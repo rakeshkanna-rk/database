@@ -4,7 +4,12 @@
     "title": "Bros Bay",
     "image": "/img_works/_logos/brosbay.svg",
     "type": "logo",
-    "links": []
+    "links": [
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/bros_bay.in/"
+      }
+    ]
   },
   {
     "id": "tiva-logo",
