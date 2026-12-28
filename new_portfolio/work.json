@@ -235,49 +235,66 @@
       "id": "bros-bay",
       "title": "Bros Bay",
       "image": "/img_works/_logos/brosbay.svg",
-      "type": "logo"
+      "type": "logo",
+      "links": []
     },
     {
       "id": "tiva-logo",
       "title": "TIVA Creatives",
       "image": "/img_works/_logos/tiva.svg",
-      "type": "logo"
+      "type": "logo",
+      "links": [
+        { "label": "Instagram", "url": "https://www.instagram.com/tiva.creatives/" },
+        { "label": "LinkedIn", "url": "https://www.linkedin.com/company/tivacreatives/" }
+      ]
+    },
+    {
+      "id": "aura",
+      "title": "Aura Player",
+      "image": "/img_works/_logos/aura_player.svg",
+      "type": "logo",
+      "links": [
+        { "label": "Live website", "url": "https://auraplayer-offline.vercel.app/" }
+      ]
     },
     {
       "id": "rakesh-kanna",
       "title": "Rakesh Kanna",
       "image": "/img_works/_logos/rakeshkanna.svg",
-      "type": "logo"
+      "type": "logo",
+      "links": []
     },
     {
       "id": "madhan",
       "title": "Madhan Media",
       "image": "/img_works/_logos/madhan.svg",
-      "type": "logo"
-    },
-    {
-      "id": "bytex-bot",
-      "title": "Bytex Bot",
-      "image": "/img_works/_logos/bytex_bot.svg",
-      "type": "logo"
+      "type": "logo",
+      "links": []
     },
     {
       "id": "textplay",
       "title": "Textplay",
       "image": "/img_works/_logos/textplay.svg",
-      "type": "logo"
+      "type": "logo",
+      "links": []
     },
     {
       "id": "time-logo",
       "title": "TIME",
       "image": "/img_works/_logos/time.svg",
-      "type": "logo"
+      "type": "logo",
+      "links": [
+        { "label": "Behance project", "url": "https://www.behance.net/gallery/186958023/TIME-Schedule-and-Meeting-App" }
+      ]
     },
     {
       "id": "travel-guy-logo",
       "title": "Travel Guy",
       "image": "/img_works/_logos/travel_guy.svg",
-      "type": "logo"
+      "type": "logo",
+      "links": [
+        { "label": "Behance project", "url": "https://www.behance.net/gallery/188872021/Travel-Guy-Tourism-Website-Landing-Page-Design" }
+      ]
     }
   ]
 }
