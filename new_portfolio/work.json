@@ -191,6 +191,13 @@
   ],
   "vibeDevelops": [
     {
+      "id": "tiva-creatives",
+      "title": "TIVA Creatives",
+      "image": "/img_works/tiva.png",
+      "type": "website",
+      "showOnHome": true
+    },
+    {
       "id": "aura-player",
       "title": "Aura Player",
       "image": "/img_works/auraplayer/aura_player.png",
@@ -221,6 +228,50 @@
       "url": "https://editorthiruvasagam.vercel.app/",
       "type": "website",
       "showOnHome": true
+    }
+  ],
+  "logos": [
+    {
+      "id": "bros-bay",
+      "title": "Bros Bay",
+      "image": "/img_works/_logos/BROS BAY.svg",
+      "type": "logo"
+    },
+    {
+      "id": "bytex-bot",
+      "title": "Bytex Bot",
+      "image": "/img_works/_logos/bytex_bot.svg",
+      "type": "logo"
+    },
+    {
+      "id": "logo-design",
+      "title": "Logo Design",
+      "image": "/img_works/_logos/logo.svg",
+      "type": "logo"
+    },
+    {
+      "id": "rakesh-kanna",
+      "title": "Rakesh Kanna",
+      "image": "/img_works/_logos/rakeshkanna.svg",
+      "type": "logo"
+    },
+    {
+      "id": "textplay",
+      "title": "Textplay",
+      "image": "/img_works/_logos/textplay.svg",
+      "type": "logo"
+    },
+    {
+      "id": "time-logo",
+      "title": "TIME",
+      "image": "/img_works/_logos/time.svg",
+      "type": "logo"
+    },
+    {
+      "id": "travel-guy-logo",
+      "title": "Travel Guy",
+      "image": "/img_works/_logos/travel_guy.svg",
+      "type": "logo"
     }
   ]
 }
