@@ -1,0 +1,111 @@
+[
+  {
+    "id": "mic-and-mac",
+    "title": "Mic & Mac",
+    "image": [
+      "/img_works/micandmac/micandmac.png",
+      "/img_works/micandmac/img1.webp",
+      "/img_works/micandmac/img2.webp",
+      "/img_works/micandmac/img3.webp"
+    ],
+    "url": "https://www.behance.net/gallery/252714299/Mic-Mac",
+    "type": "carousel"
+  },
+  {
+    "id": "eventure",
+    "title": "Eventure",
+    "image": [
+      "/img_works/eventure/eventure.png",
+      "/img_works/eventure/img1.webp",
+      "/img_works/eventure/img2.webp",
+      "/img_works/eventure/img3.webp",
+      "/img_works/eventure/img4.webp",
+      "/img_works/eventure/img5.webp",
+      "/img_works/eventure/img6.webp",
+      "/img_works/eventure/img7.webp"
+    ],
+    "url": "https://www.behance.net/gallery/253999607/Eventure-An-Event-Booking-Social-Connect-App",
+    "type": "carousel"
+  },
+  {
+    "id": "travel-guy",
+    "title": "Travel Guy",
+    "image": [
+      "/img_works/travelguy/travelguy.png",
+      "/img_works/travelguy/img1.webp",
+      "/img_works/travelguy/img2.webp",
+      "/img_works/travelguy/img3.webp",
+      "/img_works/travelguy/img4.webp",
+      "/img_works/travelguy/img5.webp"
+    ],
+    "url": "https://www.behance.net/gallery/188872021/Travel-Guy-Tourism-Website-Landing-Page-Design",
+    "type": "carousel"
+  },
+  {
+    "id": "education-center",
+    "title": "Education Center",
+    "image": [
+      "/img_works/educenter/educenter.png",
+      "/img_works/educenter/img1.webp",
+      "/img_works/educenter/img2.webp",
+      "/img_works/educenter/img3.webp",
+      "/img_works/educenter/img4.webp",
+      "/img_works/educenter/img5.webp",
+      "/img_works/educenter/img6.webp",
+      "/img_works/educenter/img7.webp",
+      "/img_works/educenter/img8.webp",
+      "/img_works/educenter/img9.webp",
+      "/img_works/educenter/img10.webp",
+      "/img_works/educenter/img11.webp"
+    ],
+    "url": "https://www.behance.net/gallery/178610739/Education-Center-A-Learning-app-Case-study",
+    "type": "carousel"
+  },
+  {
+    "id": "vision-pro",
+    "title": "Instagram for Vision Pro",
+    "image": [
+      "/img_works/visionpro/visionpro.png",
+      "/img_works/visionpro/img1.png",
+      "/img_works/visionpro/img2.jpg",
+      "/img_works/visionpro/img3.jpg"
+    ],
+    "url": "https://www.behance.net/gallery/178698351/Instagram-for-Vision-Pro-Case-study",
+    "type": "carousel"
+  },
+  {
+    "id": "darkest",
+    "title": "DarkEST",
+    "image": [
+      "/img_works/darkest/darkest.png",
+      "/img_works/darkest/darkest_view.png"
+    ],
+    "url": "https://marketplace.visualstudio.com/items?itemName=RakeshKannaS.darkest-theme",
+    "type": "carousel"
+  },
+  {
+    "id": "glass-morphism-icons",
+    "title": "Glass Morphism Icons",
+    "image": [
+      "/img_works/glassicons/glassicons.png",
+      "/img_works/glassicons/icons.svg",
+      "/img_works/glassicons/cta.svg"
+    ],
+    "url": "https://www.behance.net/gallery/193911215/Glass-Morphism-Icons",
+    "type": "carousel"
+  },
+  {
+    "id": "time",
+    "title": "TIME",
+    "image": [
+      "/img_works/time/time.png",
+      "/img_works/time/img1.webp",
+      "/img_works/time/img2.webp",
+      "/img_works/time/img3.webp",
+      "/img_works/time/img4.webp",
+      "/img_works/time/img5.webp"
+    ],
+    "url": "https://www.behance.net/gallery/186958023/TIME-Schedule-and-Meeting-App",
+    "type": "carousel"
+  }
+]

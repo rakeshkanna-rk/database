@@ -1,0 +1,72 @@
+[
+  {
+    "id": "visutech",
+    "title": "VISUTECH Magazine",
+    "image": [
+      "/img_works/visutech/visutech.png",
+      "/img_works/visutech/1img.webp",
+      "/img_works/visutech/2img.webp",
+      "/img_works/visutech/3img.webp",
+      "/img_works/visutech/4img.webp",
+      "/img_works/visutech/5img.webp",
+      "/img_works/visutech/6img.webp",
+      "/img_works/visutech/7img.webp",
+      "/img_works/visutech/8img.webp",
+      "/img_works/visutech/9img.webp"
+    ],
+    "url": "https://rakeshkanna-rk.github.io/work/view-project/visutech",
+    "category": "MAGAZINE DESIGN",
+    "type": "poster"
+  },
+  {
+    "id": "godfather",
+    "title": "THE GODFATHER",
+    "image": [
+      "/img_works/_posters/godfather/godfather.png",
+      "/img_works/_posters/godfather/img1.webp",
+      "/img_works/_posters/godfather/img2.webp",
+      "/img_works/_posters/godfather/img3.webp",
+      "/img_works/_posters/godfather/img4.webp",
+      "/img_works/_posters/godfather/img5.webp",
+      "/img_works/_posters/godfather/img6.webp"
+    ],
+    "url": "https://www.behance.net/gallery/188872021/Travel-Guy-Tourism-Website-Landing-Page-Design",
+    "category": "BOOK COVER DESIGN",
+    "type": "poster"
+  },
+  {
+    "id": "LUC",
+    "title": "Lokesh Cinematic Universe",
+    "image": "/img_works/_posters/lcu.png",
+    "category": "MOVIE POSTER DESIGN",
+    "type": "poster"
+  },
+  {
+    "id": "porsche911",
+    "title": "Porsche 911 GT3 RS",
+    "image": "/img_works/_posters/porsche911.png",
+    "category": "CAR POSTER",
+    "type": "poster"
+  },
+  {
+    "id": "f1",
+    "title": "FORMULA 1",
+    "image": "/img_works/_posters/f1.png",
+    "category": "CAR POSTER",
+    "type": "poster"
+  },
+  {
+    "id": "bugatti",
+    "title": "BUGATTI",
+    "image": "/img_works/_posters/bugatti.png",
+    "category": "CAR POSTER",
+    "type": "poster"
+  },
+  {
+    "id": "mclaren",
+    "title": "MCLAREN",
+    "image": "/img_works/_posters/mclaren.png",
+    "category": "CAR POSTER",
+    "type": "poster"
+  }
+]
