@@ -238,21 +238,27 @@
       "type": "logo"
     },
     {
-      "id": "bytex-bot",
-      "title": "Bytex Bot",
-      "image": "/img_works/_logos/bytex_bot.svg",
-      "type": "logo"
-    },
-    {
-      "id": "logo-design",
-      "title": "Logo Design",
-      "image": "/img_works/_logos/logo.svg",
+      "id": "tiva-logo",
+      "title": "Tiva",
+      "image": "/img_works/_logos/tiva.svg",
       "type": "logo"
     },
     {
       "id": "rakesh-kanna",
       "title": "Rakesh Kanna",
       "image": "/img_works/_logos/rakeshkanna.svg",
+      "type": "logo"
+    },
+    {
+      "id": "madhan",
+      "title": "Madhan Media",
+      "image": "/img_works/_logos/madhan.svg",
+      "type": "logo"
+    },
+    {
+      "id": "bytex-bot",
+      "title": "Bytex Bot",
+      "image": "/img_works/_logos/bytex_bot.svg",
       "type": "logo"
     },
     {
