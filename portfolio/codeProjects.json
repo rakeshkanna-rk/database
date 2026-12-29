@@ -1,7 +1,7 @@
 [
   {
     "title": "EzyDB",
-    "img": "https://rakeshkanna-rk.github.io/database/portfolio/img/projects/ezydb.png",
+    "img": "https://rakeshkanna-rk.github.io/database/portfolio/img/projects/ezydb.webp",
     "link": "https://github.com/ezycode-org/EzyDB",
     "desc": [
       "A lightweight, file-based NoSQL database system built with Python.",
@@ -13,7 +13,7 @@
   },
   {
     "title": "DarkEST",
-    "img": "https://rakeshkanna-rk.github.io/database/portfolio/img/projects/darkest.png",
+    "img": "https://rakeshkanna-rk.github.io/database/portfolio/img/projects/darkest.webp",
     "link": "https://github.com/rakeshkanna-rk/darkest",
     "desc": [
       "A visually soothing dark theme for Visual Studio Code.",
@@ -25,7 +25,7 @@
   },
   {
     "title": "Pip Creator",
-    "img": "https://rakeshkanna-rk.github.io/database/portfolio/img/projects/pipcreator.png",
+    "img": "https://rakeshkanna-rk.github.io/database/portfolio/img/projects/pipcreator.webp",
     "link": "https://github.com/rakeshkanna-rk/pipCreator",
     "desc": [
       "CLI tool to help developers quickly generate and publish Python packages.",
@@ -37,7 +37,7 @@
   },
   {
     "title": "Code Editor",
-    "img": "https://rakeshkanna-rk.github.io/database/portfolio/img/projects/codeeditor.png",
+    "img": "https://rakeshkanna-rk.github.io/database/portfolio/img/projects/codeeditor.webp",
     "link": "https://github.com/rakeshkanna-rk/Code-Editor",
     "web": "https://rakeshkanna-rk.github.io/Code-Editor/",
     "desc": [
@@ -50,7 +50,7 @@
   },
   {
     "title": "Markdown Editor",
-    "img": "https://rakeshkanna-rk.github.io/database/portfolio/img/projects/markdowneditor.png",
+    "img": "https://rakeshkanna-rk.github.io/database/portfolio/img/projects/markdowneditor.webp",
     "link": "https://github.com/rakeshkanna-rk/Markdown-Editor",
     "web": "https://rakeshkanna-rk.github.io/Markdown-Editor/",
     "desc": [
@@ -63,7 +63,7 @@
   },
   {
     "title": "MonoCipher",
-    "img": "https://rakeshkanna-rk.github.io/database/portfolio/img/projects/monocipher.png",
+    "img": "https://rakeshkanna-rk.github.io/database/portfolio/img/projects/monocipher.webp",
     "link": "https://github.com/rakeshkanna-rk/MonoCipher",
     "desc": [
       "Implements a simple monoalphabetic substitution cipher in Python.",

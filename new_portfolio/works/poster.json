@@ -3,7 +3,7 @@
     "id": "visutech",
     "title": "VISUTECH Magazine",
     "image": [
-      "/img_works/visutech/visutech.png",
+      "/img_works/visutech/visutech.webp",
       "/img_works/visutech/1img.webp",
       "/img_works/visutech/2img.webp",
       "/img_works/visutech/3img.webp",
@@ -22,7 +22,7 @@
     "id": "godfather",
     "title": "THE GODFATHER",
     "image": [
-      "/img_works/_posters/godfather/godfather.png",
+      "/img_works/_posters/godfather/godfather.webp",
       "/img_works/_posters/godfather/img1.webp",
       "/img_works/_posters/godfather/img2.webp",
       "/img_works/_posters/godfather/img3.webp",
@@ -37,35 +37,35 @@
   {
     "id": "LUC",
     "title": "Lokesh Cinematic Universe",
-    "image": "/img_works/_posters/lcu.png",
+    "image": "/img_works/_posters/lcu.webp",
     "category": "MOVIE POSTER DESIGN",
     "type": "poster"
   },
   {
     "id": "porsche911",
     "title": "Porsche 911 GT3 RS",
-    "image": "/img_works/_posters/porsche911.png",
+    "image": "/img_works/_posters/porsche911.webp",
     "category": "CAR POSTER",
     "type": "poster"
   },
   {
     "id": "f1",
     "title": "FORMULA 1",
-    "image": "/img_works/_posters/f1.png",
+    "image": "/img_works/_posters/f1.webp",
     "category": "CAR POSTER",
     "type": "poster"
   },
   {
     "id": "bugatti",
     "title": "BUGATTI",
-    "image": "/img_works/_posters/bugatti.png",
+    "image": "/img_works/_posters/bugatti.webp",
     "category": "CAR POSTER",
     "type": "poster"
   },
   {
     "id": "mclaren",
     "title": "MCLAREN",
-    "image": "/img_works/_posters/mclaren.png",
+    "image": "/img_works/_posters/mclaren.webp",
     "category": "CAR POSTER",
     "type": "poster"
   }

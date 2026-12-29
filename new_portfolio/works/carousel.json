@@ -3,7 +3,7 @@
     "id": "mic-and-mac",
     "title": "Mic & Mac",
     "image": [
-      "/img_works/micandmac/micandmac.png",
+      "/img_works/micandmac/micandmac.webp",
       "/img_works/micandmac/img1.webp",
       "/img_works/micandmac/img2.webp",
       "/img_works/micandmac/img3.webp"
@@ -15,7 +15,7 @@
     "id": "eventure",
     "title": "Eventure",
     "image": [
-      "/img_works/eventure/eventure.png",
+      "/img_works/eventure/eventure.webp",
       "/img_works/eventure/img1.webp",
       "/img_works/eventure/img2.webp",
       "/img_works/eventure/img3.webp",
@@ -31,7 +31,7 @@
     "id": "travel-guy",
     "title": "Travel Guy",
     "image": [
-      "/img_works/travelguy/travelguy.png",
+      "/img_works/travelguy/travelguy.webp",
       "/img_works/travelguy/img1.webp",
       "/img_works/travelguy/img2.webp",
       "/img_works/travelguy/img3.webp",
@@ -45,7 +45,7 @@
     "id": "education-center",
     "title": "Education Center",
     "image": [
-      "/img_works/educenter/educenter.png",
+      "/img_works/educenter/educenter.webp",
       "/img_works/educenter/img1.webp",
       "/img_works/educenter/img2.webp",
       "/img_works/educenter/img3.webp",
@@ -65,10 +65,10 @@
     "id": "vision-pro",
     "title": "Instagram for Vision Pro",
     "image": [
-      "/img_works/visionpro/visionpro.png",
-      "/img_works/visionpro/img1.png",
-      "/img_works/visionpro/img2.jpg",
-      "/img_works/visionpro/img3.jpg"
+      "/img_works/visionpro/visionpro.webp",
+      "/img_works/visionpro/img1.webp",
+      "/img_works/visionpro/img2.webp",
+      "/img_works/visionpro/img3.webp"
     ],
     "url": "https://www.behance.net/gallery/178698351/Instagram-for-Vision-Pro-Case-study",
     "type": "carousel"
@@ -77,8 +77,8 @@
     "id": "darkest",
     "title": "DarkEST",
     "image": [
-      "/img_works/darkest/darkest.png",
-      "/img_works/darkest/darkest_view.png"
+      "/img_works/darkest/darkest.webp",
+      "/img_works/darkest/darkest_view.webp"
     ],
     "url": "https://marketplace.visualstudio.com/items?itemName=RakeshKannaS.darkest-theme",
     "type": "carousel"
@@ -87,7 +87,7 @@
     "id": "glass-morphism-icons",
     "title": "Glass Morphism Icons",
     "image": [
-      "/img_works/glassicons/glassicons.png",
+      "/img_works/glassicons/glassicons.webp",
       "/img_works/glassicons/icons.svg",
       "/img_works/glassicons/cta.svg"
     ],
@@ -98,7 +98,7 @@
     "id": "time",
     "title": "TIME",
     "image": [
-      "/img_works/time/time.png",
+      "/img_works/time/time.webp",
       "/img_works/time/img1.webp",
       "/img_works/time/img2.webp",
       "/img_works/time/img3.webp",

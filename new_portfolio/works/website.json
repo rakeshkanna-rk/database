@@ -2,14 +2,14 @@
   {
     "id": "tiva-creatives",
     "title": "TIVA Creatives",
-    "image": "/img_works/tiva.png",
+    "image": "/img_works/tiva.webp",
     "type": "website",
     "showOnHome": true
   },
   {
     "id": "aura-player",
     "title": "Aura Player",
-    "image": "/img_works/auraplayer/aura_player.png",
+    "image": "/img_works/auraplayer/aura_player.webp",
     "url": "https://auraplayer-offline.vercel.app/",
     "type": "website",
     "showOnHome": true
@@ -17,7 +17,7 @@
   {
     "id": "content-studio",
     "title": "Content Studio",
-    "image": "/img_works/contentstudio/content_studio.png",
+    "image": "/img_works/contentstudio/content_studio.webp",
     "url": "https://content-calendar-2.ai.studio/",
     "type": "website",
     "showOnHome": true
@@ -25,7 +25,7 @@
   {
     "id": "G-Tech",
     "title": "G-Tech",
-    "image": "/img_works/gtech.png",
+    "image": "/img_works/gtech.webp",
     "url": "https://generalizedtechnology.vercel.app/",
     "type": "website",
     "showOnHome": true
@@ -33,7 +33,7 @@
   {
     "id": "thiru",
     "title": "Thiruvasagam Editor",
-    "image": "/img_works/thiru.png",
+    "image": "/img_works/thiru.webp",
     "url": "https://editorthiruvasagam.vercel.app/",
     "type": "website",
     "showOnHome": true
